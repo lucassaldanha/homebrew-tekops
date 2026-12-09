@@ -3,25 +3,25 @@
 class Tekops < Formula
   desc "Helper CLI for operating a Teku node"
   homepage "https://github.com/lucassaldanha/tekops"
-  version "0.11.0"
+  version "0.12.0"
   license "Apache-2.0"
 
   on_macos do
     # No Intel macOS build is published.
     depends_on arch: :arm64
 
-    url "https://github.com/lucassaldanha/tekops/releases/download/v0.11.0/tekops-v0.11.0-aarch64-macos.tar.gz"
-    sha256 "a2a781badd4dcdadf79f2caebdc9807afa2dc9a6bc26e80160a9c1d23e4f1be8"
+    url "https://github.com/lucassaldanha/tekops/releases/download/v0.12.0/tekops-v0.12.0-aarch64-macos.tar.gz"
+    sha256 "d1ddc440a7bb0bbd826e3b511ad671f212cc0664d7b4ef885abee9df82698140"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/lucassaldanha/tekops/releases/download/v0.11.0/tekops-v0.11.0-x86_64-linux.tar.gz"
-      sha256 "3432bc46af8781a76b1efd3ee64753719b4f311056e280f5f7a60ab3154f418a"
+      url "https://github.com/lucassaldanha/tekops/releases/download/v0.12.0/tekops-v0.12.0-x86_64-linux.tar.gz"
+      sha256 "9afad5b03825377d3d28f0293e1479c625e7e16449f1d229d57007bc8463812a"
     end
     on_arm do
-      url "https://github.com/lucassaldanha/tekops/releases/download/v0.11.0/tekops-v0.11.0-aarch64-linux.tar.gz"
-      sha256 "a17ca85bd61852e3c3497223cfff61325a8ba57a45136a3aa238310d643bbcdf"
+      url "https://github.com/lucassaldanha/tekops/releases/download/v0.12.0/tekops-v0.12.0-aarch64-linux.tar.gz"
+      sha256 "e4200c2a4bcb4e05662df0224d17f9f42126e8d2ed61e741766f9196266af58e"
     end
   end
 
